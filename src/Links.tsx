@@ -70,7 +70,7 @@ const Links = () => (
     </div>
 
     <div className="mt-6 border-b border-line">
-      {bookingUrl && <Row href={bookingUrl} title="Book a conversation" />}
+      {bookingUrl && <Row href={bookingUrl} title="Book a call" detail="30 minutes with me" />}
       <Row
         href={withSource(presency.href, source)}
         title={presency.title}

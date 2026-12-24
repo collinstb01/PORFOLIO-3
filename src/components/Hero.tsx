@@ -12,7 +12,7 @@ const Hero = () => (
       </p>
       <div className="mt-8 flex flex-wrap gap-3">
         {bookingUrl ? (
-          <LinkButton href={bookingUrl}>Book a conversation</LinkButton>
+          <LinkButton href={bookingUrl}>Book a call</LinkButton>
         ) : (
           <LinkButton href={`mailto:${email}`}>Email me</LinkButton>
         )}

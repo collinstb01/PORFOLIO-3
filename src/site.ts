@@ -13,7 +13,8 @@ export type StrategyProject = {
 };
 
 /** Calendar or WhatsApp link for booking a conversation. */
-export const bookingUrl: string | null = null;
+export const bookingUrl: string | null =
+  "https://calendly.com/collins-presency/30min";
 
 export const course = {
   title: "Marketing and Sales for Small Business Owners",

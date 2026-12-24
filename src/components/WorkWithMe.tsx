@@ -49,7 +49,7 @@ const WorkWithMe = () => (
         <div className="mt-8">
           {bookingUrl ? (
             <LinkButton href={bookingUrl} look="light">
-              Book a conversation
+              Book a call
             </LinkButton>
           ) : (
             <LinkButton href={`mailto:${email}`} look="light">
