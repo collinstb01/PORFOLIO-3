@@ -8,6 +8,7 @@
   --color-line: #e4e2ea;
   --color-brand: #4a2fe0;
   --color-brand-tint: #ebe8ff;
+  --color-sun: #ffd447;
   --color-school: #0b7a4b;
   --color-school-tint: #dcf3e6;
 }
@@ -30,5 +31,37 @@ body {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+}
+
+@keyframes slide {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+}
+
+.ticker {
+  animation: slide 28s linear infinite;
+}
+
+.ticker-wrap:hover .ticker {
+  animation-play-state: paused;
+}
+
+.rise {
+  animation: rise 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker,
+  .rise {
+    animation: none;
   }
 }

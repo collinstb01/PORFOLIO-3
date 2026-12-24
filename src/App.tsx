@@ -1,5 +1,6 @@
 import Header from "./components/Header.tsx";
 import Hero from "./components/Hero.tsx";
+import Areas from "./components/Areas.tsx";
 import Building from "./components/Building.tsx";
 import Projects from "./components/Projects.tsx";
 import Experience from "./components/Experience.tsx";
@@ -13,6 +14,7 @@ function App() {
       <Header />
       <main>
         <Hero />
+        <Areas />
         <Building />
         <Projects />
         <Experience />

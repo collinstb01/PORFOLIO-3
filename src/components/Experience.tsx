@@ -1,6 +1,15 @@
 const Experience = () => {
   const experiences = [
     {
+      title: "Founder",
+      company: "Presency",
+      type: "",
+      period: "Present",
+      location: "Nigeria",
+      description:
+        "Building Presency and Presency Schools. I lead the product and engineering, and run Presency's marketing and sales: positioning, pricing, ads and content, merchant onboarding and follow-up, and helping shop owners sell more.",
+    },
+    {
       title: "Senior Full-Stack / Backend Engineer",
       company: "Mr Tob",
       type: "Full-time",
@@ -52,7 +61,7 @@ const Experience = () => {
             <div className="text-soft">
               <p>{exp.period}</p>
               <p>
-                {exp.type}, {exp.location}
+                {[exp.type, exp.location].filter(Boolean).join(", ")}
               </p>
             </div>
             <div>

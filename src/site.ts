@@ -17,9 +17,11 @@ export const bookingUrl: string | null =
   "https://calendly.com/collins-presency/30min";
 
 export const course = {
-  title: "Marketing and Sales for Small Business Owners",
-  description:
-    "Get new customers, bring old ones back and run ads that sell.",
+  intro: "We're building a community",
+  title: "For business owners who want to grow and scale",
+  description: "With a course, guides and an execution plan.",
+  /** The results members want. Shown as small stickers. */
+  topics: ["Get more customers", "Ads that sell", "Repeat buyers"],
   status: "Coming in 2027",
   /** The Presency signup page, once it exists. */
   signupUrl: null as string | null,
@@ -53,8 +55,41 @@ export const skills = [
 
 export const workingOn = [
   "Taking Presency to more small businesses",
-  "Teaching business owners marketing and sales",
+  "Building a community of business owners who want to scale",
   "Testing new ways to help a business grow",
+];
+
+export const roles = [
+  "Founder at Presency",
+  "Software Engineer",
+  "Marketing & Sales Strategist",
+];
+
+export const areas = [
+  {
+    title: "Building products",
+    description:
+      "I take a product from first idea to paying customers. I built Presency and Presency Schools.",
+    includes: ["Product development", "Founder-led growth", "Pricing and plans"],
+  },
+  {
+    title: "Software and AI engineering",
+    description:
+      "I design and build the web apps, mobile apps, backends and AI tools behind them.",
+    includes: ["Web and mobile apps", "Backend systems", "AI tools"],
+  },
+  {
+    title: "Marketing and sales strategy",
+    description:
+      "I plan how a product reaches customers, wins them and keeps them. I do this for Presency every day.",
+    includes: [
+      "Go-to-market strategy",
+      "Positioning",
+      "Customer acquisition",
+      "Customer retention",
+      "Business education",
+    ],
+  },
 ];
 
 /** The section stays hidden until there is at least one real project here. */

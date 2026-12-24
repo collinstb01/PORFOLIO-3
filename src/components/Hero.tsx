@@ -1,14 +1,21 @@
-import { bookingUrl, email, socials } from "../site";
+import { bookingUrl, email, roles, socials } from "../site";
 import LinkButton from "./LinkButton";
 
 const Hero = () => (
   <section className="grid items-end gap-8 lg:grid-cols-[1.25fr_1fr] lg:gap-14">
     <div className="order-2 lg:order-1 lg:pb-4">
+      <ul className="mb-5 flex flex-col font-semibold text-brand sm:flex-row sm:flex-wrap sm:gap-x-6">
+        {roles.map((role) => (
+          <li key={role}>{role}</li>
+        ))}
+      </ul>
       <h1 className="text-[2.6rem] font-bold leading-[1.04] tracking-[-0.035em] text-balance sm:text-6xl lg:text-7xl">
-        I build products that help small businesses sell more.
+        I build products and take them to market.
       </h1>
-      <p className="mt-6 max-w-md text-lg text-soft sm:text-xl">
-        I'm Collins, founder of Presency and a software engineer.
+      <p className="mt-6 max-w-xl text-lg text-soft sm:text-xl">
+        I'm Collins, a software engineer and founder of Presency. I build
+        technology, develop marketing and sales strategies, and work with
+        businesses to acquire customers and grow.
       </p>
       <div className="mt-8 flex flex-wrap gap-3">
         {bookingUrl ? (
