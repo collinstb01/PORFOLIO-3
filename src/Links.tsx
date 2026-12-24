@@ -130,9 +130,7 @@ const Links = () => (
           className="min-h-52 bg-brand text-white"
         >
           <p className="font-medium text-[#d9d3ff]">
-            {course.signupUrl
-              ? "Join the community"
-              : course.intro}
+            {course.intro}
           </p>
           <h2 className="mt-1 text-2xl font-bold leading-tight tracking-tight">
             {course.title}
@@ -148,9 +146,14 @@ const Links = () => (
               </li>
             ))}
           </ul>
-          {!course.signupUrl && (
-            <p className="mt-4 font-medium text-[#d9d3ff]">{course.status}</p>
-          )}
+          <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 font-medium">
+            {course.signupUrl && (
+              <span className="rounded-lg bg-white px-4 py-2 font-semibold text-ink">
+                Join the list
+              </span>
+            )}
+            <span className="text-[#d9d3ff]">{course.status}</span>
+          </div>
         </Tile>
 
         <Tile

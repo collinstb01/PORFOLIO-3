@@ -17,14 +17,15 @@ export const bookingUrl: string | null =
   "https://calendly.com/collins-presency/30min";
 
 export const course = {
-  intro: "We're building a community",
-  title: "For business owners who want to grow and scale",
+  intro: "We're building The Scale Room",
+  title: "A community for business owners who want to grow and scale",
   description: "With a course, guides and an execution plan.",
   /** The results members want. Shown as small stickers. */
   topics: ["Get more customers", "Ads that sell", "Repeat buyers"],
   status: "Coming in 2027",
-  /** The Presency signup page, once it exists. */
-  signupUrl: null as string | null,
+  /** The Scale Room signup page. Use the full link: the short one drops the source. */
+  signupUrl:
+    "https://thescaleroom.presency.co/c/7lywDge78r9aUmD9q0G_QuttGrKal9N8?pc=7lywDge78r9aUmD9q0G_QuttGrKal9N8" as string | null,
 };
 
 export const presency = {
