@@ -1,4 +1,4 @@
-import { presency, schools, withSource, workingOn } from "../site";
+import { course, presency, schools, withSource, workingOn } from "../site";
 import LinkButton from "./LinkButton";
 
 const Building = () => (
@@ -60,6 +60,32 @@ const Building = () => (
             Visit Schools
           </LinkButton>
         </div>
+      </div>
+    </article>
+
+    <article className="mt-6 grid overflow-hidden rounded-2xl bg-brand text-white lg:grid-cols-[1fr_1.6fr]">
+      <div className="p-6 sm:p-10 lg:self-center">
+        <h3 className="text-2xl font-bold tracking-tight sm:text-3xl">
+          {course.name}
+        </h3>
+        <p className="mt-3 max-w-sm text-lg">
+          {course.title}. {course.status}.
+        </p>
+        <div className="mt-6">
+          <LinkButton href={withSource(course.href, "portfolio")} look="light">
+            Visit The Scale Room
+          </LinkButton>
+        </div>
+      </div>
+      <div className="flex items-center justify-center p-6 pt-2 sm:p-10">
+        <img
+          src="/scale-room-logo.svg"
+          alt=""
+          width={102}
+          height={120}
+          loading="lazy"
+          className="h-64 w-auto sm:h-80"
+        />
       </div>
     </article>
 

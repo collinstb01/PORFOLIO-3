@@ -60,7 +60,7 @@ const WorkWithMe = () => (
       </div>
       <div className="border-t border-white/30 pt-8 lg:border-l lg:border-t-0 lg:pl-12 lg:pt-0">
         <p className="font-semibold text-[#d9d3ff]">
-          {course.intro}
+          {course.name}
         </p>
         <h3 className="mt-2 text-2xl font-bold tracking-tight text-balance">
           {course.title}
@@ -68,16 +68,11 @@ const WorkWithMe = () => (
         <p className="mt-3 max-w-sm text-lg">{course.description}</p>
         <p className="mt-4 font-semibold">{course.topics.join(", ")}</p>
         <p className="mt-1 text-[#d9d3ff]">{course.status}</p>
-        {course.signupUrl && (
-          <div className="mt-6">
-            <LinkButton
-              href={withSource(course.signupUrl, "portfolio")}
-              look="light"
-            >
-              Join the list
-            </LinkButton>
-          </div>
-        )}
+        <div className="mt-6">
+          <LinkButton href={withSource(course.href, "portfolio")} look="light">
+            Join the tribe
+          </LinkButton>
+        </div>
       </div>
     </section>
   </>

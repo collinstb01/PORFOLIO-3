@@ -125,16 +125,25 @@ const Links = () => (
         </Tile>
 
         <Tile
-          href={course.signupUrl && withSource(course.signupUrl, source)}
+          href={withSource(course.href, source)}
           delay={160}
           className="min-h-52 bg-brand text-white"
         >
-          <p className="font-medium text-[#d9d3ff]">
-            {course.intro}
-          </p>
-          <h2 className="mt-1 text-2xl font-bold leading-tight tracking-tight">
+          <div className="flex items-start justify-between">
+            <h2>
+              <img
+                src="/scale-room-logo.svg"
+                alt={course.name}
+                width={102}
+                height={120}
+                className="h-40 w-auto origin-top-left transition-transform duration-300 group-hover:scale-105"
+              />
+            </h2>
+            <Arrow />
+          </div>
+          <p className="mt-5 text-xl font-bold leading-tight tracking-tight">
             {course.title}
-          </h2>
+          </p>
           <p className="mt-2 text-lg leading-snug">{course.description}</p>
           <ul className="mt-4 flex flex-wrap gap-2 text-ink">
             {course.topics.map((topic, i) => (
@@ -147,11 +156,9 @@ const Links = () => (
             ))}
           </ul>
           <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 font-medium">
-            {course.signupUrl && (
-              <span className="rounded-lg bg-white px-4 py-2 font-semibold text-ink">
-                Join the list
-              </span>
-            )}
+            <span className="rounded-lg bg-white px-4 py-2 font-semibold text-ink">
+              Join the tribe
+            </span>
             <span className="text-[#d9d3ff]">{course.status}</span>
           </div>
         </Tile>
